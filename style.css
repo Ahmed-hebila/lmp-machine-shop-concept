@@ -124,6 +124,8 @@ textarea{min-height:130px}
 @media (max-width:900px){
   .hero,.split,.contact,.row2,.foot,.steps{grid-template-columns:1fr}
   .zones{display:none}
+  .brand small{display:none}
+  .brand{font-size:21px}
   .bom td:nth-child(2){width:auto}
   .tblock{grid-template-columns:1fr 1fr}
   .tblock div:nth-child(4n){border-right:1px solid var(--ink)}
